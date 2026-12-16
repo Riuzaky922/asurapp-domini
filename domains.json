@@ -1,0 +1,22 @@
+{
+  "version": 3,
+  "updatedAt": "2026-12-16T00:00:00Z",
+  "providers": {
+    "animeunity": [
+      "animeunity.cv",
+      "animeunity.to"
+    ],
+    "animesaturn": [
+      "animesaturn.net",
+      "animesaturn.me",
+      "animesaturn.su",
+      "animesaturn.ro"
+    ],
+    "streamingcommunity": [
+      "streaming-community.credit"
+    ],
+    "streamingcommunity-embed": [
+      "v.vidxgo.co"
+    ]
+  }
+}
