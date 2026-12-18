@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-18T00:00:00Z",
+  "providers": {
+    "streamingcommunity": {
+      "brand": "streaming[.-]?communit",
+      "sources": [
+        "https://www.giardiniblog.it/streamingcommunity-nuovo-link/",
+        "https://www.nemoxyz.cloud/film-e-serie-tv-il-miglior-sito-online-streamingcommunity-il-link-aggiornato/"
+      ],
+      "verify": {
+        "path": "/api/v1/web/archive",
+        "query": { "q": "asura", "limit": "1" },
+        "okField": "ok",
+        "listField": "items"
+      }
+    }
+  }
+}
